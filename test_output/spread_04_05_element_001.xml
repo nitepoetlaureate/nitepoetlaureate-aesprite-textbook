@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<nano_banana_prompt>
+  <element_id>L_photo_mouse_01</element_id>
+  <image_specifications>
+    <dimensions width="800" height="600" dpi="300"/>
+    <color_space>sRGB</color_space>
+  </image_specifications>
+  <positive_prompt>
+    Professional 1996 Klutz Press style image, period-accurate hardware,
+    Kodak Gold 400 film grain, bright educational photography,
+    hard shadows, no gradients, bold primary colors
+  </positive_prompt>
+  <negative_prompt>
+    modern technology, soft shadows, gradients, antialiasing,
+    smartphone, tablet, wireless, LED, LCD
+  </negative_prompt>
+</nano_banana_prompt>

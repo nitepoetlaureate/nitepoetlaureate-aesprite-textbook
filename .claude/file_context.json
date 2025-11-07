@@ -1,0 +1,43 @@
+{
+  "relevant_patterns": [
+    "*.py",
+    "tests/**/*.py",
+    "config/**/*.yaml",
+    "config/**/*.yml",
+    "*.toml",
+    "*.ini",
+    "*.cfg",
+    "*.md",
+    "assets/**/*",
+    "prompts/**/*",
+    "scripts/**/*"
+  ],
+  "ignore_patterns": [
+    "*.pyc",
+    "__pycache__/**/*",
+    ".pytest_cache/**/*",
+    ".mypy_cache/**/*",
+    ".venv/**/*",
+    "venv/**/*",
+    "build/**/*",
+    "dist/**/*",
+    "*.egg-info/**/*",
+    ".git/**/*",
+    "htmlcov/**/*"
+  ],
+  "priority_files": [
+    "pyproject.toml",
+    "CLAUDE.md",
+    "README.md",
+    "config/master_config.yaml",
+    "pytest.ini",
+    "requirements.txt"
+  ],
+  "test_directories": [
+    "tests"
+  ],
+  "source_directories": [
+    ".",
+    "scripts"
+  ]
+}

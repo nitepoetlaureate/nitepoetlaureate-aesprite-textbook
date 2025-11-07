@@ -1,0 +1,83 @@
+# master_config.yaml
+# Master Configuration for Klutz Press Computer Graphics Workbook
+# Single source of truth for all project settings
+
+project:
+  name: "Klutz Press Computer Graphics Workbook"
+  year: 1996
+  pages: 20
+
+# Asset paths and resources
+assets:
+  paths:
+    fonts: "assets/fonts"
+    textures: "assets/textures"
+    templates: "assets/templates"
+    generated: "assets/generated"
+
+technical:
+  canvas_size: [3400, 2200]  # Two-page spread dimensions in pixels
+  spine_width: 462            # Spine dead zone width in pixels (center binding area)
+  dpi: 300                    # Print-quality resolution
+  color_space: "sRGB"         # Standard RGB color space
+
+  # Spiral binding configuration
+  binding:
+    hole_diameter: 12          # Diameter of binding holes in pixels
+    hole_count: 11             # Number of binding holes along spine
+    hole_spacing: 35           # Spacing between holes in pixels
+    edge_margin: 50            # Distance from top/bottom edges to first hole
+    coil_color: [150, 150, 150]  # RGB color for spiral binding coils
+
+aesthetic_rules:
+  # 70/20/10 Color Distribution Rule
+  color_distribution:
+    klutz_primary: 0.70       # Foundation palette (Red, Blue, Yellow, etc.)
+    nickelodeon_accent: 0.20  # Energetic orange (#F57D0D - Pantone 021 C)
+    goosebumps_theme: 0.10    # Acid green (#95C120) for special effects
+
+  # Maximum rotation angles for element types (in degrees)
+  rotation_limits:
+    text: 5                   # Text blocks and headlines: minimal tilt
+    containers: 15            # Feature boxes and containers: moderate chaos
+    photos: 10                # Instructional photos: subtle rotation
+
+  # Texture overlay opacity settings
+  texture_opacity:
+    global: 0.08              # Overall paper texture blend strength
+
+  # Paper color palette for aged paper effect
+  paper_colors:
+    aged_newsprint: "#F4E8D0"  # Warm, slightly yellowed paper
+    cream_paper: "#F8F4E6"     # Soft cream colored paper
+    white_copy: "#FFFFFF"       # Standard white copy paper
+    white: "#FFFFFF"            # Pure white
+    off_white: "#FAFAFA"        # Slightly off-white
+    kraft: "#D4C5B9"           # Brown kraft paper color
+
+print_simulation:
+  # Simulated 1996 offset printing artifacts
+
+  # CMYK channel misregistration (in pixels)
+  cmyk_shift:
+    magenta: [1, 0]           # +1px horizontal shift
+    yellow: [0, -1]           # -1px vertical shift
+
+  dot_gain: 0.95              # Ink spread on uncoated paper (brightness factor)
+  vignette: 0.15              # Natural light falloff intensity
+  spine_shadow: 0.20          # Page curvature shadow opacity
+
+validation:
+  # Period Police validation rules
+  enforce_period_accuracy: true        # Check for anachronistic terms in prompts
+  check_color_ratios: true             # Verify 70/20/10 color distribution
+  validate_safe_zones: true            # Ensure content respects margins
+  prevent_spine_intrusion: true        # Block content from spine dead zone
+
+layout:
+  # Safe zone margins (in pixels from canvas edges)
+  safe_zones:
+    left: 100                          # Left page outer margin
+    right: 100                         # Right page outer margin
+    top: 100                           # Top margin
+    bottom: 100                        # Bottom margin
